@@ -1,18 +1,42 @@
 # Pulso
 
-**[Probar el piloto de Pulso](https://pulso-piloto.snughatch4.chatgpt.site/)** · [Dejar feedback](https://pulso-piloto.snughatch4.chatgpt.site/#feedback)
+**Try the pilot** · [English](https://pulso-piloto.snughatch4.chatgpt.site/en) · [Español](https://pulso-piloto.snughatch4.chatgpt.site/es) · [Français](https://pulso-piloto.snughatch4.chatgpt.site/fr)
 
-Pulso reúne tareas, calendario, dinero y bienestar para tomar una decisión concreta sobre el día. Por ejemplo, puedes ver cuánto tiempo queda entre dos compromisos, qué pago requiere atención y cómo cambia el plan si hoy prefieres bloques cortos.
+[About in English](#english) · [Acerca de Pulso](#español) · [À propos de Pulso](#français)
 
-## Prueba de cinco minutos
+## English
 
-1. Abre **Ejemplo** y ve al **Resumen**. Mira qué cabe antes del siguiente compromiso.
-2. En **Agente**, compara el plan con la opción **Solo 30 minutos**. Revisa qué queda fuera.
-3. En **Bienestar**, inicia un bloque sin distracciones con una intención concreta.
-4. Cuéntame en **Feedback** qué decisión te ayudó a tomar y qué te faltó.
+Pulso helps you decide what comes first when appointments, tasks, and bills pile up. See what fits between commitments, which payment needs attention, and how the plan changes if you have less time or energy.
 
-## Mi espacio
+**Five-minute demo**
 
-Puedes usar Pulso en móvil o escritorio. En **Perfil**, elige cómo quieres que te llame y guarda una copia para trasladar tus registros a otro navegador. El perfil, los movimientos, la agenda y el diario se guardan en tu dispositivo. El formulario de feedback envía únicamente el comentario que escribas y su categoría.
+1. Open [Pulso in English](https://pulso-piloto.snughatch4.chatgpt.site/en), choose **Demo**, and check the **Overview**.
+2. In **Assistant**, try **Only 30 minutes** and see what moves out of the plan.
+3. In **Well-being**, set an intention and start a short focus session.
+4. Tell me which decision Pulso helped you make and what was missing. [Leave feedback](https://pulso-piloto.snughatch4.chatgpt.site/en#feedback)
 
-Piloto creado por **Juan Pablo Méndez Cárdenas**.
+Your profile and records stay in your browser. The language switch keeps the same space. You can also move a copy to another device from **Profile**.
+
+## Español
+
+Pulso te ayuda a decidir qué hacer primero cuando se juntan citas, tareas y pagos. Mira qué cabe entre compromisos, qué pago necesita atención y cómo cambia el plan si tienes menos tiempo o energía.
+
+1. Abre [Pulso en español](https://pulso-piloto.snughatch4.chatgpt.site/es), elige **Ejemplo** y revisa el **Resumen**.
+2. En **Agente**, prueba **Solo 30 minutos**. En **Bienestar**, elige una intención e inicia un bloque corto.
+3. Cuéntame qué decisión te ayudó a tomar y qué faltó. [Dejar feedback](https://pulso-piloto.snughatch4.chatgpt.site/es#feedback)
+
+Tu perfil y tus registros se guardan en tu navegador. Puedes cambiar de idioma en el mismo espacio o llevar una copia a otro dispositivo desde **Perfil**.
+
+## Français
+
+Pulso vous aide à choisir par quoi commencer quand les rendez-vous, les tâches et les paiements s’accumulent. Voyez ce qui tient entre deux rendez-vous, quel paiement demande votre attention et comment le plan évolue avec moins de temps ou d’énergie.
+
+1. Ouvrez [Pulso en français](https://pulso-piloto.snughatch4.chatgpt.site/fr), choisissez **Démo** et consultez la **Vue d’ensemble**.
+2. Dans l’**Assistant**, essayez **Seulement 30 minutes**. Dans **Bien-être**, choisissez une intention et lancez une courte séance.
+3. Dites-moi ce que Pulso vous a aidé à décider et ce qui vous a manqué. [Laisser un commentaire](https://pulso-piloto.snughatch4.chatgpt.site/fr#feedback)
+
+Votre profil et vos données restent dans votre navigateur. Vous pouvez changer de langue dans le même espace ou transférer une copie sur un autre appareil depuis **Profil**.
+
+---
+
+**Juan Pablo Méndez Cárdenas**
